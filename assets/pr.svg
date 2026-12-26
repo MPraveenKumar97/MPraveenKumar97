@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 410 64" width="410" height="64">
+<title>PR and a mountain trail</title>
+<style>
+@keyframes follow {from {stroke-dashoffset:44} to {stroke-dashoffset:-236}}
+.trail{animation:follow 7s ease-in-out -2s infinite}
+@media(prefers-reduced-motion:reduce){.trail{animation:none}}
+</style>
+<defs>
+<linearGradient id="fade"><stop stop-color="#119c91" stop-opacity="0"/><stop offset="1" stop-color="#119c91"/></linearGradient>
+<path id="ridge" d="M3 42H78L92 31L99 36L119 17L145 42H167"/>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round" stroke-width="2" fill="none">
+<use href="#ridge" stroke="url(#fade)"/>
+<use href="#ridge" transform="translate(410 0) scale(-1 1)" stroke="url(#fade)"/>
+<path class="trail" d="M3 42H78L92 31L99 36L119 17L145 42H167" stroke="#54dacc" stroke-width="3.5" stroke-dasharray="14 266"/>
+<path class="trail" d="M3 42H78L92 31L99 36L119 17L145 42H167" transform="translate(410 0) scale(-1 1)" stroke="#54dacc" stroke-width="3.5" stroke-dasharray="14 266"/>
+</g>
+<rect x="176" y="3" width="58" height="58" rx="18" fill="#13273d"/>
+<path d="M0 23V0H12A6 6 0 0 1 12 12H6M10 23V5H24A6 6 0 0 1 24 17H19L26 24" transform="translate(188 18) scale(1.14)" stroke="#72eed8" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
